@@ -235,6 +235,7 @@ See also [awesome-honeypots](https://github.com/paralax/awesome-honeypots).
 - [Shufflecake](https://shufflecake.net/) - Plausible deniability for multiple hidden filesystems on Linux.
 - [USB Keystroke Injection Protection](https://github.com/google/ukip) - Daemon for blocking USB keystroke injection devices on Linux systems.
 - [chkrootkit](http://chkrootkit.org/) - Locally checks for signs of a rootkit on GNU/Linux systems.
+- [SpecStream](https://specstream.ai/data) : Live web data engine indexing legal subprocessor disclosures, SEC Form ADV/D filings, and 17M+ structured datasets with source URLs.
 
 ### Sandboxes
 
